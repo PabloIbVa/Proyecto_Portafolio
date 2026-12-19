@@ -8,7 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:portafolio": "node dist/portafolio/server/server.mjs",
-    "deploy": "ng build --configuration production --base-href /Proyecto_Portafolio/ && npx angular-cli-ghpages --dir=dist/portafolio/browser/browser --no-silent"
+    "deploy": "ng deploy --base-href /Proyecto_Portafolio/"
 
   },
   "prettier": {
