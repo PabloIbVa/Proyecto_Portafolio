@@ -48,18 +48,20 @@ npm start          # ng serve → http://localhost:4200/
 
 ## Deploy a GitHub Pages
 
-El sitio vive en `https://<usuario>.github.io/Proyecto_Portafolio/`, por eso el build usa `--base-href /Proyecto_Portafolio/`.
+El sitio vive en `https://pabloibva.github.io/Proyecto_Portafolio/`, por eso el build usa `--base-href /Proyecto_Portafolio/`.
+
+Para desplegar, un solo comando:
 
 ```bash
 npm run deploy
 ```
 
-### Importante: carpeta duplicada en el script deploy
+Esto ejecuta el build de producción y publica el contenido de `dist/portafolio/browser` a la rama `gh-pages` usando `angular-cli-ghpages`.
 
-El script `deploy` en `package.json` apunta a `dist/portafolio/browser/browser`, pero el `outputPath` real configurado en `angular.json` es `dist/portafolio/browser`. El `browser` extra está de más.
+Alternativamente, puedes usar el builder de deploy configurado en `angular.json` directamente:
 
 ```bash
-ng build --configuration production --base-href /Proyecto_Portafolio/ && npx angular-cli-ghpages --dir=dist/portafolio/browser --no-silent
+ng deploy --base-href /Proyecto_Portafolio/
 ```
 
 
