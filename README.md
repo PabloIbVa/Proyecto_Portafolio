@@ -63,9 +63,3 @@ Alternativamente, puedes usar el builder de deploy configurado en `angular.json`
 ```bash
 ng deploy --base-href /Proyecto_Portafolio/
 ```
-
-
-**File:** angular.json (L20-20)
-```json
-            "outputPath": "dist/portafolio/browser",
-```
